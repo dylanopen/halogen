@@ -1,0 +1,8 @@
+[package]
+name = "halogen_backend"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+halogen_color = { path = "../color" }
+halogen_window_events = { path = "../window_events" }

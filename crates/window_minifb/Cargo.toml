@@ -1,0 +1,13 @@
+[package]
+name = "halogen_window_minifb"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+halogen_backend = { path = "../backend" }
+halogen_window_events = { path = "../window_events" }
+
+[dependencies.minifb]
+version = "0.28.0"
+default-features = false
+features = ["x11"]

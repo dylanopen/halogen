@@ -1,0 +1,24 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/app",
+    "crates/backend",
+    "crates/color",
+    "crates/texture",
+    "crates/window_events",
+    "crates/window_minifb",
+]
+
+[package]
+name = "halogen"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+halogen_app = { path = "crates/app" }
+halogen_backend = { path = "crates/backend" }
+halogen_color = { path = "crates/color" }
+halogen_window_minifb = { path = "crates/window_minifb" }
+halogen_texture = { path = "crates/texture" }
+halogen_window_events = { path = "crates/window_events" }
+
